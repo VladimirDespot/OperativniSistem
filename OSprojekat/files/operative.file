@@ -1,0 +1,4 @@
+root/sys
+LDA 200;
+JMP 0;
+HLT;
